@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arguments </title>
+</head>
+<body>
+    <p id="P"></p>
+    <script>
+        function findMax(){
+            var max= argument[0];
+            for (i=0; i<arguments.length; i++){
+                if (arguments[i]>max){
+                    max=arguments[i];
+                }
+            }
+            return max;
+        }
+        document.getElementById("P").innerHTML = findMax(1, 2, 3, 4, 5);
+    </script>
+    
+</body>
+</html>
